@@ -11,11 +11,9 @@
 
 ## 🎬 플레이 영상
 
-[![섬마을 숭숭이 플레이 영상](https://img.youtube.com/vi/YOUTUBE_ID/maxresdefault.jpg)](https://youtu.be/YOUTUBE_ID)
+[![섬마을 숭숭이 플레이 영상](https://img.youtube.com/vi/jWTTRlcTEc8/maxresdefault.jpg)](https://www.youtube.com/watch?v=jWTTRlcTEc8)
 
 ▶ 이미지를 클릭하면 유튜브로 이동합니다
-
-> 📌 유튜브 링크 추가 예정
 
 <br>
 
