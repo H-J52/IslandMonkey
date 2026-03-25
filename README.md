@@ -1,4 +1,3 @@
-[README_IslandMonkey.md](https://github.com/user-attachments/files/26240428/README_IslandMonkey.md)
 # 🙈 섬마을 숭숭이 — 방치형 경영 시뮬레이션 모바일 게임
 
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
