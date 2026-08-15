@@ -28,7 +28,7 @@
 
 ## 🛠 기술 스택
 
-`Unity` `C#` `뒤끝 SDK` `Blender` `Figma` `Git Bash`
+`Unity` `C#` `Blender` `Figma` `Git Bash`
 
 <br>
 
